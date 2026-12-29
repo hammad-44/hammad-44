@@ -1,16 +1,20 @@
-<div align="center">
+﻿<div align="center">
 
-<img src="assets/hero.svg" alt="Hammad Haider — Creative Software Engineer" width="100%" />
+<img src="assets/github-profile-hero.png" alt="Hammad Haider — Full-Stack & Sitecore XM Cloud Engineer" width="100%" />
 
 <br />
 
 <a href="https://devhammad.vercel.app"><strong>PORTFOLIO ↗</strong></a>
 &nbsp;&nbsp; / &nbsp;&nbsp;
-<a href="https://github.com/hammad-44"><strong>GITHUB ↗</strong></a>
+<a href="https://devhammad.vercel.app/blog"><strong>SITECORE ARTICLES ↗</strong></a>
+&nbsp;&nbsp; / &nbsp;&nbsp;
+<a href="https://devhammad.vercel.app/sitecore"><strong>SITECORE HUB ↗</strong></a>
+&nbsp;&nbsp; / &nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/hammad-haider"><strong>LINKEDIN ↗</strong></a>
 
 <br /><br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=14&duration=3200&pause=900&color=9CA3AF&center=true&vCenter=true&repeat=true&width=560&height=28&lines=I+build+software+with+purpose.;Full+stack+%2F+AI+%2F+computer+vision.;Curiosity+in.+Useful+things+out." alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=900&color=E62325&center=true&vCenter=true&repeat=true&width=650&height=28&lines=Enterprise+Sitecore+XM+Cloud+%26+Next.js+Architecture.;Sitecore+Content+SDK+%C2%B7+Sitecore+Search+%C2%B7+19-Locale+Multisite.;Python+%26+AI+Automation+for+Composable+Web+Systems." alt="Animated introduction" />
 
 </div>
 
@@ -20,26 +24,29 @@
 <tr>
 <td width="58%" valign="top">
 
-### A LITTLE ABOUT ME
+### ABOUT ME
 
-I’m Hammad — a developer interested in the space between **useful engineering and ambitious ideas**.
+I’m **Hammad Haider** — a Full-Stack Developer at **7 Kings Code** (Lahore, Pakistan) and Founder of **Triamorph Systems**.
 
-I work across the stack, from Python backends and React interfaces to machine-learning experiments and computer-vision systems.
+I build enterprise composable web platforms on **Sitecore XM Cloud**, **Sitecore Content SDK (JSS)**, **Sitecore Search**, and **Next.js / TypeScript** — alongside **Python, FastAPI, and AI/CV** systems.
 
-I like projects with a clear purpose, thoughtful details, and enough complexity to teach me something.
+- 🏆 **2026 Sitecore Digital Experience Award** — Core developer on an enterprise Drupal-to-Sitecore XM Cloud migration across **19 locales** (CWS multisite brand portals).
+- ⚡ Built real-time **XM Cloud Webhook + Sitecore Search Ingestion API** pipelines indexing multilingual news in under 20 minutes.
+- ✍️ Publishing practitioner deep dives on XM Cloud, Content SDK, Sitecore Search, and PowerShell/GraphQL migration audits at **[devhammad.vercel.app/blog](https://devhammad.vercel.app/blog)**.
 
 </td>
 <td width="42%" valign="top">
 
-### CURRENT TOOLBOX
+### CORE TOOLBOX
 
-`Python` `Django` `FastAPI`
+**Composable DXP & CMS**
+`Sitecore XM Cloud` `Content SDK` `Sitecore JSS` `Sitecore Search` `Page Builder` `GraphQL`
 
-`React` `JavaScript` `Firebase`
+**Frontend & Edge**
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Astro` `Vercel`
 
-`Machine Learning` `OpenCV` `OCR`
-
-`Java` `Android` `Git`
+**Backend, Automation & AI**
+`Python` `FastAPI` `PowerShell` `Azure DevOps` `PostgreSQL` `OpenCV` `YOLOv8 ONNX`
 
 </td>
 </tr>
@@ -48,10 +55,38 @@ I like projects with a clear purpose, thoughtful details, and enough complexity 
 ---
 
 <p align="center">
-<sub>01 &nbsp; / &nbsp; SELECTED EXPERIMENTS</sub>
+<sub>01 &nbsp; / &nbsp; SELECTED WORK &amp; TECHNICAL WRITING</sub>
 </p>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### Enterprise 19-Locale Sitecore XM Cloud Series
+
+**Composable DXP / Architecture Field Notes**
+
+In-depth engineering guides covering 19-locale Drupal-to-XM-Cloud migrations, sub-20-minute Sitecore Search webhook ingestion, multilingual template inheritance, Content SDK + Next.js App Router, and PowerShell/GraphQL audits.
+
+`XM CLOUD` &nbsp; `SITECORE SEARCH` &nbsp; `CONTENT SDK` &nbsp; `NEXT.JS`
+
+[READ ARTICLES ↗](https://devhammad.vercel.app/blog)
+
+</td>
+<td width="50%" valign="top">
+
+### Triamorph Tools
+
+**Privacy-First Browser Utilities · Founder**
+
+112 client-side developer, PDF, text, and image tools across 10 categories that run 100% locally in your browser — zero uploads, zero accounts, zero tracking.
+
+`JAVASCRIPT` &nbsp; `CLIENT-SIDE` &nbsp; `112 TOOLS`
+
+[LAUNCH TRIAMORPH TOOLS ↗](https://tools.triamorphsystems.com)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -59,11 +94,11 @@ I like projects with a clear purpose, thoughtful details, and enough complexity 
 
 ### ScamAway
 
-**Security / Machine learning**
+**Web Security / FastAPI & Machine Learning**
 
-A phishing-URL detection project pairing a React interface with a Python API and a trained classifier.
+Fake e-commerce & domain risk detection platform analyzing SSL, WHOIS, DNS, policies, and content with >93% classification accuracy.
 
-`REACT` &nbsp; `FASTAPI` &nbsp; `ML`
+`PYTHON` &nbsp; `FASTAPI` &nbsp; `MACHINE LEARNING` &nbsp; `REACT`
 
 [VIEW REPOSITORY ↗](https://github.com/hammad-44/ScamAway-web)
 
@@ -72,37 +107,15 @@ A phishing-URL detection project pairing a React interface with a Python API and
 
 <img src="assets/vision-card.svg" alt="Computer vision project artwork" width="100%" />
 
-### VisageGuard
+### Number Plate Detection & VisageGuard
 
-**Computer vision / Desktop**
+**Real-Time Computer Vision / Deep Learning**
 
-A desktop face-search concept built around local records, image matching, and structured record management.
+30+ FPS YOLOv8 ONNX + OCR license plate surveillance suite with Fluent UI analytics, plus sub-1.5s live facial recognition alerting.
 
-`PYTHON` &nbsp; `OPENCV` &nbsp; `CUSTOMTKINTER`
+`PYTHON` &nbsp; `YOLOV8 ONNX` &nbsp; `OPENCV` &nbsp; `PYQT5`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Web Armor
-
-**Web security / Django**
-
-A website analysis tool that presents web-related findings through a straightforward Django interface.
-
-`PYTHON` &nbsp; `DJANGO` &nbsp; `WEB SECURITY`
-
-</td>
-<td width="50%" valign="top">
-
-### Number Plate Recognition
-
-**Computer vision / OCR**
-
-An offline project exploring detection and text recognition for Pakistani vehicle number plates.
-
-`YOLO` &nbsp; `OPENCV` &nbsp; `OCR`
+[ANPR REPO ↗](https://github.com/hammad-44/Number-Plate-Detection-System) &nbsp;·&nbsp; [VISAGEGUARD ↗](https://github.com/hammad-44/VisageGuardDesktop-main)
 
 </td>
 </tr>
@@ -111,30 +124,30 @@ An offline project exploring detection and text recognition for Pakistani vehicl
 ---
 
 <p align="center">
-<sub>02 &nbsp; / &nbsp; HOW I LIKE TO WORK</sub>
+<sub>02 &nbsp; / &nbsp; HOW I BUILD</sub>
 </p>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-**01 — Understand**
+**01 — Author-First**
 
-Start with the real problem, not the trendiest technology.
-
-</td>
-<td width="33%" valign="top">
-
-**02 — Build**
-
-Make the core workflow work before adding unnecessary complexity.
+Design XM Cloud components that regional content teams across 19+ locales can edit cleanly in Page Builder.
 
 </td>
 <td width="33%" valign="top">
 
-**03 — Refine**
+**02 — Composable & Lean**
 
-Improve clarity, reliability, and the details people actually notice.
+Keep Server/Client boundaries sharp, webhooks idempotent, and frontend bundles fast at the edge.
+
+</td>
+<td width="33%" valign="top">
+
+**03 — Document & Share**
+
+Turn real migration, search, and localization edge cases into clear engineering guides for the community.
 
 </td>
 </tr>
@@ -144,15 +157,15 @@ Improve clarity, reliability, and the details people actually notice.
 
 <div align="center">
 
-### MORE FROM THE WORKBENCH
-
-<a href="https://github.com/hammad-44?tab=repositories">Browse all repositories ↗</a>
+<a href="https://devhammad.vercel.app"><strong>devhammad.vercel.app ↗</strong></a>
 &nbsp;&nbsp; · &nbsp;&nbsp;
-<a href="https://devhammad.vercel.app">Visit my portfolio ↗</a>
+<a href="https://devhammad.vercel.app/blog"><strong>Engineering Blog ↗</strong></a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/hammad-haider"><strong>LinkedIn ↗</strong></a>
 
 <br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=hammad-44&style=flat-square&color=9B87F5&label=VISITS" alt="Profile visits" />
+<img src="https://komarev.com/ghpvc/?username=hammad-44&style=flat-square&color=E62325&label=VISITS" alt="Profile visits" />
 
 <br />
 
