@@ -1,4 +1,6 @@
-﻿<div align="center">
+<!-- LIVE SYNCED VERSION PUSHED TO https://github.com/hammad-44/hammad-44/blob/main/README.md -->
+
+<div align="center">
 
 <img src="assets/github-profile-hero.png" alt="Hammad Haider — Full-Stack & Sitecore XM Cloud Engineer" width="100%" />
 
@@ -11,6 +13,8 @@
 <a href="https://devhammad.vercel.app/sitecore"><strong>SITECORE HUB ↗</strong></a>
 &nbsp;&nbsp; / &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/hammad-haider"><strong>LINKEDIN ↗</strong></a>
+&nbsp;&nbsp; / &nbsp;&nbsp;
+<a href="https://x.com/devhammad_"><strong>X ↗</strong></a>
 
 <br /><br />
 
@@ -162,6 +166,10 @@ Turn real migration, search, and localization edge cases into clear engineering 
 <a href="https://devhammad.vercel.app/blog"><strong>Engineering Blog ↗</strong></a>
 &nbsp;&nbsp; · &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/hammad-haider"><strong>LinkedIn ↗</strong></a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://x.com/devhammad_"><strong>X (@devhammad_) ↗</strong></a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="https://dev.to/devhammad_"><strong>DEV.to ↗</strong></a>
 
 <br /><br />
 
